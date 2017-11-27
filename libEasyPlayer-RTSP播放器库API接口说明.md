@@ -1,8 +1,11 @@
-概述
+**概述**
 
 libEasyPlayer实现对RTSP直播流进行实时采集和解码显示，稳定，高效，低延时；解码可采用intel硬件解码和软件解码两种方式，能实时进行录像和快照抓图，OSD叠加等功能。
  
-API接口函数定义
+***
+
+
+**API接口函数定义**
 
 
 Ø  int EasyPlayer_Init();
@@ -217,3 +220,4 @@ channelId [IN] 当前播放的流通道ID，该ID是EasyPlayer_OpenStream函数�
 函数说明：
 
 播放器停止播放音频；
+***
