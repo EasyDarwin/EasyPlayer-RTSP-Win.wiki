@@ -125,7 +125,7 @@ channelId [IN] 当前播放的流通道ID，该ID是EasyPlayer_OpenStream（）�
 Show [IN]  0=不显示，1=显示；
 
  
-int EasyPlayer_ShowOSD(int channelId, int show, EASY_PALYER_OSD osd);
+Ø int EasyPlayer_ShowOSD(int channelId, int show, EASY_PALYER_OSD osd);
 
  
 函数说明：
