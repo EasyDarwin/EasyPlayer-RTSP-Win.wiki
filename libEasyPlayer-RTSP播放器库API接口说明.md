@@ -16,6 +16,8 @@ libEasyPlayer实现对RTSP直播流进行实时采集和解码显示，稳定，
 
 参数说明：
  
+***
+
 
 Ø  void EasyPlayer_Release();
 
@@ -25,6 +27,8 @@ libEasyPlayer实现对RTSP直播流进行实时采集和解码显示，稳定，
 
 参数说明：
  
+***
+
 
 Ø int EasyPlayer_OpenStream(const char *url, HWND hWnd, RENDER_FORMAT renderFormat, int rtpovertcp, const char *username, const char *password, MediaSourceCallBack callback, void *userPtr, bool bHardDecode);
 
@@ -51,7 +55,8 @@ Callback：[IN] 播放器回调音视频数据回调函数
 userPtr：[IN] 用户自定义传入数据
 
 bHardDecode：[IN] 是否采用硬件解码 1=是，0=否
- 
+
+***
 
 Ø void EasyPlayer_CloseStream(int channelId);
 
@@ -62,6 +67,8 @@ bHardDecode：[IN] 是否采用硬件解码 1=是，0=否
 参数说明：
 
 channelId [IN] 当前播放的流通道ID，该ID是EasyPlayer_OpenStream函数打开流的返回值；
+
+***
 
 
 Ø int EasyPlayer_SetFrameCache(int channelId, int cache);
@@ -77,6 +84,8 @@ channelId [IN] 当前播放的流通道ID，该ID是EasyPlayer_OpenStream（）�
 cache [IN] 当前通道的流播放设置的缓存的视频帧数，Eg: 缓存10帧，则cache = 10；
  
 
+***
+
 
 Ø int EasyPlayer_SetShownToScale(int channelId, int shownToScale);
 
@@ -91,6 +100,8 @@ channelId [IN] 当前播放的流通道ID，该ID是EasyPlayer_OpenStream（）�
 shownToScale [IN] 0=整个窗口区域显示，1=按比例显示；
 
  
+***
+
 Ø int EasyPlayer_SetDecodeType(int channelId, int decodeKeyframeOnly);<不常用>
 
 函数说明：
@@ -103,6 +114,8 @@ channelId [IN] 当前播放的流通道ID，该ID是EasyPlayer_OpenStream（）�
 
 decodeKeyframeOnly [IN]  0=所有帧解码，1=只解码关键帧；
 
+***
+
  
 Ø int EasyPlayer_SetRenderRect(int channelId, LPRECT lpSrcRect);<不常用>
 
@@ -113,6 +126,8 @@ decodeKeyframeOnly [IN]  0=所有帧解码，1=只解码关键帧；
 channelId [IN] 当前播放的流通道ID，该ID是EasyPlayer_OpenStream函数打开流的返回值；
 
 lpSrcRect [IN]  矩形框结构体指针，指向设置渲染区域的矩形结构体；
+
+***
 
  
 Ø int EasyPlayer_ShowStatisticalInfo(int channelId, int show);
@@ -126,6 +141,8 @@ lpSrcRect [IN]  矩形框结构体指针，指向设置渲染区域的矩形结�
 channelId [IN] 当前播放的流通道ID，该ID是EasyPlayer_OpenStream（）函数打开流的返回值；
 
 Show [IN]  0=不显示，1=显示；
+
+***
 
  
 Ø int EasyPlayer_ShowOSD(int channelId, int show, EASY_PALYER_OSD osd);
@@ -160,6 +177,8 @@ RECTrect;//OSD基于图像右上角显示区域
 }EASY_PALYER_OSD;
  
  
+***
+
 
 Ø int EasyPlayer_SetDragStartPoint(int channelId, POINT pt);<不可用>
 
@@ -167,6 +186,8 @@ RECTrect;//OSD基于图像右上角显示区域
 
 参数说明：
  
+***
+
 
 Ø int EasyPlayer_SetDragEndPoint(int channelId, POINT pt);<不可用>
 
@@ -175,12 +196,16 @@ RECTrect;//OSD基于图像右上角显示区域
 参数说明：
  
 
+***
+
 Ø int EasyPlayer_ResetDragPoint(int channelId);<不可用>
 
 函数说明：
 
 参数说明：
  
+
+***
 
 Ø int EasyPlayer_StartManuRecording(int channelId);
 
@@ -193,6 +218,8 @@ RECTrect;//OSD基于图像右上角显示区域
 channelId [IN] 当前播放的流通道ID，该ID是EasyPlayer_OpenStream函数打开流的返回值；
 
  
+***
+
 Ø int EasyPlayer_StopManuRecording(int channelId);
 
 函数说明：
@@ -202,6 +229,8 @@ channelId [IN] 当前播放的流通道ID，该ID是EasyPlayer_OpenStream函数�
 参数说明：
 
 channelId [IN] 当前播放的流通道ID，该ID是EasyPlayer_OpenStream函数打开流的返回值；
+
+***
 
  
 Ø int EasyPlayer_PlaySound(int channelId);
@@ -215,9 +244,14 @@ channelId [IN] 当前播放的流通道ID，该ID是EasyPlayer_OpenStream函数�
 channelId [IN] 当前播放的流通道ID，该ID是EasyPlayer_OpenStream函数打开流的返回值；
 
  
+***
+
 Ø int EasyPlayer_StopSound();
 
 函数说明：
 
 播放器停止播放音频；
+
 ***
+
+# 
