@@ -145,23 +145,40 @@ Show [IN]  0=不显示，1=显示；
 ***
 
  
-int EasyPlayer_ShowOSD(int channelId, int show, EASY_PALYER_OSD osd);
+Ø int EasyPlayer_ShowOSD(int channelId, int show, EASY_PALYER_OSD osd);
+
 函数说明：
+
 播放器设置自定义显示OSD信息；
+
 参数说明：
+
 channelId [IN] 当前播放的流通道ID，该ID是EasyPlayer_OpenStream（）函数打开	流的返回值；
+
 Show [IN]  0=不显示，1=显示；
+
 Osd [IN] osd显示信息填充结构，定义如下：
+
 typedef struct tagEASY_PALYER_OSD
+
 {
+
 	char	stOSD[1024];	//OSD字幕信息
+
 	DWORD	alpha;		//透明通到0-255 
+
 	DWORD	color;		//RGB(0xf9,0xf9,0xf9)
+
 	DWORD	shadowcolor;	//OSD背景颜色RGB(0x4d,0x4d,0x4d) 全为0背景透明
+
 	RECT	rect;		//OSD基于图像右上角显示区域
+
         int     size; //OSD字体的大小
+
 }EASY_PALYER_OSD;
-注意：osd字幕叠加通过”\r\n“结束符进行换行，一行的长度不能超过128个字节，总的OSD叠加不能超过1024个字节。其中OSD大小设置只有D3D渲染模式才能生效；
+
+注意：osd字幕叠加通过”\r\n“结束符进行换行，一行的长度不能超过128个字节，总的OSD叠加不能超过1024个字节。其中OSD大小设置只有D3D
+渲染模式才能生效；
  
  
 ***
